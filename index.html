@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- SEO meta -->
+  <title>Simple Essential Eatery — Fresh Snacks, Drinks & Mains</title>
+  <meta name="description" content="Simple Essential Eatery: affordable snacks, milkshakes, fries, chapati and hearty mains like goat meat & chicken. View our menu, opening hours and contact details.">
+  <meta name="keywords" content="eatery, snacks, milkshakes, fries, chapati, goat meat, chicken, simple menu">
+  <link rel="canonical" href="https://example.com/">
+
+  <!-- Open Graph (social sharing) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Simple Essential Eatery — Fresh Snacks, Drinks & Mains">
+  <meta property="og:description" content="Affordable tasty snacks, drinks and hearty mains. Check our menu and hours.">
+  <meta property="og:url" content="https://example.com/">
+  <meta property="og:site_name" content="Simple Essential Eatery">
+
+  <!-- Twitter card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Simple Essential Eatery">
+  <meta name="twitter:description" content="Affordable tasty snacks, drinks and hearty mains.">
+
+  <!-- Icons -->
+  <link rel="icon" href="/favicon.ico" sizes="32x32" type="image/x-icon">
+
+  <!-- Structured data (JSON-LD) for local business / SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Simple Essential Eatery",
+    "description": "Affordable snacks, drinks, sides and mains like goat meat & chicken.",
+    "url": "https://example.com/",
+    "telephone": "+254-700-000000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Market Street",
+      "addressLocality": "Nairobi",
+      "addressRegion": "KE",
+      "postalCode": "00100",
+      "addressCountry": "KE"
+    },
+    "openingHours": ["Mo-Su 08:00-22:00"]
+  }
+  </script>
+
+  <style>
+    /* Minimal, accessible styles */
+    :root{font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; color-scheme: light dark;}
+    body{margin:0;line-height:1.6;font-size:16px;background:#fff;color:#111}
+    header, nav, main, footer, aside, section, article{display:block}
+    .container{max-width:1000px;margin:0 auto;padding:1rem}
+    a:focus{outline:3px solid Highlight;outline-offset:2px}
+    .skip-link{position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden}
+    .skip-link:focus{position:static;width:auto;height:auto;clip:auto;margin-bottom:1rem}
+    .nav-list{display:flex;gap:1rem;flex-wrap:wrap;list-style:none;padding:0;margin:0}
+    .hero{padding:1.25rem;border-radius:8px;background:#f7f7f7}
+    .menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+    .card{padding:0.75rem;border-radius:8px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,0.06)}
+    footer{font-size:0.9rem;padding-top:1rem;color:#555}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header role="banner">
+    <div class="container">
+      <h1 id="site-title">Simple Essential Eatery</h1>
+      <p class="tagline">Fresh snacks, hearty mains, and milkshakes — fast, affordable, friendly.</p>
+
+      <nav role="navigation" aria-label="Primary" class="primary-nav">
+        <ul class="nav-list">
+          <li><a href="#about" id="nav-about">About</a></li>
+          <li><a href="#menu" id="nav-menu">Menu</a></li>
+          <li><a href="#hours" id="nav-hours">Hours</a></li>
+          <li><a href="#contact" id="nav-contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" role="main">
+    <div class="container">
+
+      <section aria-labelledby="about-heading" class="hero">
+        <h2 id="about-heading">About Simple Essential Eatery</h2>
+        <p>We serve a concise menu of crowd favourites designed for quick service and big flavour. Our focus is on consistent quality, affordable prices and friendly service. This page uses semantic HTML and accessibility best-practices so all visitors can easily find what they need.</p>
+      </section>
+
+      <article aria-labelledby="menu-heading" id="menu">
+        <h2 id="menu-heading">Menu highlights</h2>
+        <p>Browse our main categories below. Prices are shown as a guide and may vary by location.</p>
+
+        <section aria-labelledby="snacks-heading">
+          <h3 id="snacks-heading">Snacks & Sides</h3>
+          <ul>
+            <li><strong>Beef Samosa</strong> — minced beef wrapped & fried (serving suggestion: sweet & chili sauce) — KSh 40</li>
+            <li><strong>Bhajia / Viazi Karai</strong> — spiced potato fritters — KSh 50</li>
+            <li><strong>Chapati</strong> — freshly made flatbread — KSh 20</li>
+            <li><strong>Essential Fries</strong> — hand-cut fries — KSh 60</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="mains-heading">
+          <h3 id="mains-heading">Mains</h3>
+          <div class="menu-grid">
+            <div class="card" role="group" aria-labelledby="goat-heading">
+              <h4 id="goat-heading">Goat Meat</h4>
+              <p>Slow-cooked goat meat served with chapati or rice.</p>
+            </div>
+            <div class="card" role="group" aria-labelledby="chicken-heading">
+              <h4 id="chicken-heading">Chicken</h4>
+              <p>Marinated and grilled or stewed chicken options.</p>
+            </div>
+            <div class="card" role="group" aria-labelledby="drinks-heading">
+              <h4 id="drinks-heading">Drinks & Milkshakes</h4>
+              <p>Fresh juices, soft drinks and milkshakes — ask for today's flavours.</p>
+            </div>
+          </div>
+        </section>
+
+      </article>
+
+      <aside aria-labelledby="hours-heading" class="card" id="hours">
+        <h3 id="hours-heading">Opening hours</h3>
+        <p>Monday — Sunday: 08:00 — 22:00</p>
+        <p><strong>Contact:</strong> <a href="tel:+254700000000">+254 700 000 000</a></p>
+      </aside>
+
+      <section aria-labelledby="contact-heading" id="contact">
+        <h2 id="contact-heading">Contact & Location</h2>
+        <p>We welcome orders and feedback. Use the contact form below or call us during opening hours.</p>
+
+        <form action="/send-message" method="post" aria-label="Contact form" class="card" onsubmit="return validateForm(event)">
+          <div>
+            <label for="name">Name</label><br>
+            <input id="name" name="name" type="text" required aria-required="true">
+          </div>
+
+          <div>
+            <label for="email">Email</label><br>
+            <input id="email" name="email" type="email" required aria-required="true">
+          </div>
+
+          <div>
+            <label for="message">Message</label><br>
+            <textarea id="message" name="message" rows="4" required aria-required="true"></textarea>
+          </div>
+
+          <div>
+            <button type="submit">Send message</button>
+          </div>
+        </form>
+      </section>
+
+      <section aria-labelledby="accessibility-heading">
+        <h2 id="accessibility-heading">Accessibility features</h2>
+        <ul>
+          <li>Landmark roles (header, main, nav, footer) and ARIA labels for clarity.</li>
+          <li>Skip link to jump directly to main content.</li>
+          <li>Accessible form controls with associated <code>&lt;label&gt;</code> elements.</li>
+          <li>High-contrast focus outlines for keyboard users.</li>
+        </ul>
+      </section>
+
+    </div>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container">
+      <p>&copy; <time datetime="2025">2025</time> Simple Essential Eatery — <a href="#contact">Contact us</a></p>
+      <nav aria-label="Footer" class="footer-nav">
+        <ul class="nav-list">
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#hours">Hours</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    // Small client-side validation and progressive enhancement
+    function validateForm(e){
+      const name = document.getElementById('name');
+      const email = document.getElementById('email');
+      const message = document.getElementById('message');
+      if(!name.value.trim() || !email.value.trim() || !message.value.trim()){
+        alert('Please complete all required fields.');
+        return false;
+      }
+      return true; // let the form submit normally (or use fetch for AJAX)
+    }
+  </script>
+</body>
+</html>
